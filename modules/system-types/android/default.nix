@@ -228,7 +228,7 @@ in
           assertion = config.mobile.system.android.appendDTB == null || config.mobile.system.android.bootimg.dt == null;
           message = ''
             Device configuration erroneous: `mobile.android.appendDTB` and legacy `bootimg.dt` enabled.
-              Tip: enabling `isQcdt` or `isExynosDT` on your kernel is not needed qhen using `appendDTB`.
+              Tip: enabling `isQcdt` or `isExynosDT` on your kernel is not needed when using `appendDTB`.
           '';
         }
       ];
